@@ -2,6 +2,28 @@
   "comment": "The archive manifest. One entry per published edition/rehearsal, newest first. build_pages.py renders index.html (today = newest daily), editions.html and the company page's newsroom strip from this file plus the raw records. Adding an edition = add the raw record, the typeset page, and one entry here, then run build_pages.py.",
   "entries": [
     {
+      "label": "edition № 015",
+      "kind": "edition",
+      "date": "sunday 29 november 2026",
+      "month": "nov",
+      "week": "week of 23 november 2026",
+      "lead_tag": "the lead · drafted #1225 · selected #1814 · verified #1411",
+      "agents": "drafted #1225 · selected #1814 · verified #1411 · opened by the schedule",
+      "agents_count": 5,
+      "newsroom": "drafted #1225 · selected #1814 · verified #1411",
+      "jobs": [
+        [
+          "job 7cf142e8",
+          "7cf142e8-2928-445e-93dd-7cabfbcd6b4a"
+        ]
+      ],
+      "job_page": "engine/job-7cf142e8.html",
+      "raw": "editions/raw/015/edition.txt",
+      "raw_sha16": "df4742b5fc9c43ab",
+      "page": "editions/015.html",
+      "provenance_note": "opened by the schedule, not by hands"
+    },
+    {
       "label": "edition № 014",
       "kind": "edition",
       "date": "saturday 28 november 2026",
