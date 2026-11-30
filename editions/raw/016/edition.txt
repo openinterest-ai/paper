@@ -1,0 +1,50 @@
+OPEN INTEREST / Daily brief, format v2. Monday, 30 November 2026.
+
+LEAD: MSCI is set to drop Strategy from its global stock benchmark.
+
+Strategy leaves the MSCI All Country World Investable Market Index at the close on 30 November 2026 under a new eligibility rule. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf] Strategy held 851,305 bitcoin as of its 23 November 2026 update, and its deletion changes what global stock funds track. [https://www.strategy.com/ledger] [https://www.ssga.com/se/en_gb/intermediary/etfs/state-street-spdr-msci-all-country-world-investable-market-ucits-etf-acc-spyi-gy]
+
+MSCI announced the removals on 11 November 2026 and set 1 December 2026 as the effective date. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf] The first application of its non-operating-company rule removes Strategy, Japan's Metaplanet and Britain's Yellow Cake from the global benchmark. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf] Strategy also appears on the deletion list for the MSCI US Prime Market 750 Index. [https://www.msci.com/eqb/us/MSCI_Nov26_USPublicList.pdf]
+
+The rule first screens for substantial operating assets. [https://app2.msci.com/webapp/index_ann/DocGet?lang=en&pub_key=aq0wbkjxPgo%3D] Companies that fail that screen face five further tests based on financial ratios, with four flags needed to fail. [https://app2.msci.com/webapp/index_ann/DocGet?lang=en&pub_key=aq0wbkjxPgo%3D] For an existing constituent, MSCI requires failure in the two most recent annual filing periods and may also consider an interim filing. [https://app2.msci.com/webapp/index_ann/DocGet?lang=en&pub_key=aq0wbkjxPgo%3D]
+
+MSCI is retiring interim restrictions that applied to a preliminary list of companies with at least half their assets in digital assets. [https://app2.msci.com/webapp/index_ann/DocGet?lang=en&pub_key=aq0wbkjxPgo%3D] The new screen reaches beyond crypto treasuries. [https://app2.msci.com/webapp/index_ann/DocGet?lang=en&pub_key=aq0wbkjxPgo%3D] Yellow Cake buys and holds physical uranium. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf] [https://www.yellowcakeplc.com/]
+
+For portfolios that fully replicate the benchmark, the deletion means selling Strategy shares. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf] MSCI puts turnover at 0.5% of a replicating portfolio's assets across the entire review. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf] Its review gives no figure for how much Strategy stock funds will sell. [https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf]
+
+Strategy's own ledger shows it was still accumulating bitcoin before the rebalance, reporting a purchase of 457 bitcoin on 23 November 2026. [https://www.strategy.com/ledger] The company also has a programme that lets it sell bitcoin to raise cash for its dollar reserve. [https://www.sec.gov/Archives/edgar/data/1050446/000119312526295586/mstr-20260706.htm]
+
+NEWS:
+
+[NEWS] Le Monde reports that Binance set a fee deadline for affected European accounts.
+Le Monde reported that Binance set 29 November 2026 as the start date for fees on balances in affected European accounts. [https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html] CoinDesk reported that the monthly fee is 0.025% of remaining crypto balances, subject to a 10 USDC minimum. [https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end] A Binance spokesperson told CoinDesk that affected accounts would close from 31 December 2026. [https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end] France's securities regulator records that Binance France's registration lapsed on 2 July 2026 at the end of the transition to EU crypto licensing. [https://www.amf-france.org/sites/institutionnel/files/pdf/61000/fr/Liste_des_PSAN_radies.pdf]
+
+[NEWS] A Pots Money trading pool loses 5.71 million USDT.
+On 29 November 2026, blockchain investigator Lookonchain reported a drain at Pots Money on BNB Smart Chain. [https://lookonchain.com/feeds/84639] The transaction receipt records about 5.71 million USDT leaving the IBS trading pool at 0x2a4B99A9c4544D35e8D266111c50B67fEA01d53d. [https://bscscan.com/tx/0xb4afba99752a799184c642046d9a9ef950c27f5204790f477901b83550136cd6] Lookonchain attributed the outflow to a sale of newly minted IBS. [https://lookonchain.com/feeds/84639] Who authorised the mint and what users ultimately lost remain unverified. [https://www.ohshit.app/incidents/pots-money-ibs-mint-sale/]
+
+[NEWS] KuCoin removes all four Monero spot pairs.
+KuCoin set the end of spot trading in Monero for 08:00 UTC on 30 November 2026. [https://www.kucoin.com/announcement/en-kucoin-will-delist-xmr-on-2026-11-30] Its live spot directory shows no Monero pairs. [https://api.kucoin.com/api/v2/symbols] The exchange said it would cancel open orders in the four pairings with USDT, USDC, ether and bitcoin. [https://www.kucoin.com/announcement/en-kucoin-will-delist-xmr-on-2026-11-30] Deposits are already closed, and KuCoin schedules withdrawals to end at 08:00 UTC on 31 December 2026, with an earlier cutoff possible. [https://www.kucoin.com/announcement/en-kucoin-will-delist-xmr-on-2026-11-30]
+
+TECH:
+
+[TECH] Chainlink schedules the end of cross-chain support for 11 networks.
+Chainlink set 30 November 2026 as the deactivation date for those networks in its Cross-Chain Interoperability Protocol. [https://docs.chain.link/changelog/deactivating-ccip-support-for-select-chains-27e89] The list includes Zora, Lens and Lisk. [https://docs.chain.link/changelog/deactivating-ccip-support-for-select-chains-27e89] After deactivation, the protocol will stop carrying messages and token transfers both to and from the affected chains. [https://docs.chain.link/changelog/deactivating-ccip-support-for-select-chains-27e89]
+
+[TECH] Adam Fuller adds a fallback to Ethereum swaps that depend on fresh quotes.
+On 10 November 2026, Fuller published Pammswap, an experimental interface for markets that let operators update quotes before a trade. [https://memos.azfuller.com/pammswap/] Some block builders leave those updates out, so the preferred quote can disappear by execution time. [https://memos.azfuller.com/pammswap/] The router can fall back to on-chain pools when the quoted route is unavailable or fails to meet the trader's minimum output. [https://memos.azfuller.com/pammswap/] Fuller says the preview has yet to be audited. [https://memos.azfuller.com/pammswap/]
+
+CULTURE:
+
+[CULTURE] Zcash voters weigh the future of the grants committee.
+The polls for Zcash holders and community panels on development funding are due to close at 02:59 UTC on 1 December 2026. [https://forum.zcashcommunity.com/t/zcg-and-the-dev-fund-timeline-for-proposals-and-polling/58906] One option winds down Zcash Community Grants while honouring existing awards. [https://forum.zcashcommunity.com/t/zcg-and-the-dev-fund-timeline-for-proposals-and-polling/58906] Another keeps the committee and redirects its share of block rewards to a fund that needs community approval to spend. [https://forum.zcashcommunity.com/t/zcg-and-the-dev-fund-timeline-for-proposals-and-polling/58906] Organisers say they will assess whether the results show enough agreement to pursue a network upgrade. [https://forum.zcashcommunity.com/t/zcg-and-the-dev-fund-timeline-for-proposals-and-polling/58906]
+
+[CULTURE] A custody filing presses the SEC to recognise national trust banks.
+In a 26 November 2026 filing, policy adviser Remi Alli asked the SEC to recognise qualifying national trust banks as custodians under its proposed rules. [https://www.sec.gov/comments/S7-2026-35/s7202635-1164159-4124808.pdf] Alli urged the SEC to require direct audit rights over companies that supply key storage hardware and cloud services to custody vendors. [https://www.sec.gov/comments/S7-2026-35/s7202635-1164159-4124808.pdf] Commissioner Hester Peirce argued on 1 October 2026 that admitting eligible state trust companies would widen competition for custody. [https://www.sec.gov/newsroom/speeches-statements/peirce-statement-proposed-amendments-custody-rules-100126] The public docket is scheduled to accept comments through 7 December 2026. [https://www.govinfo.gov/content/pkg/FR-2026-10-06/html/2026-20466.htm]
+
+READING LIST:
+[https://blog.uniswap.org/correlated-pairs-how-amms-win-the-biggest-markets] Hayden Adams makes the case that pools for assets that move together can compete with order books.
+[https://www.a16z.news/p/marc-andreessen-and-chris-dixon-why] Marc Andreessen and Chris Dixon make the venture capital case for a federal crypto market structure law.
+[https://visserlabs.substack.com/p/when-wealth-becomes-money-why-crypto] Jordi Visser argues that tokenisation blurs the boundary between an asset and the money used to buy it.
+
+METHOD:
+The 48-hour sweep ran from 10:30 UTC on 28 November 2026 to 10:30 UTC on 30 November 2026 across index notices, filings, exchanges, investigators, governance forums and masthead writing. The homepage, all 15 published editions and the rehearsal record informed rotation. Le Monde and CoinDesk supply the Binance fee and closure timetable. OhShit's incident review supplies the limits of public knowledge about Pots Money, and a BNB Smart Chain node supplied the transfer receipt. The sweep cut projected Strategy share sales and claims about who controlled the Pots Money account.

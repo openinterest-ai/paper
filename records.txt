@@ -4,6 +4,7 @@ an edition's hash in a dispute names one of these exactly.
 
 0c23178a76e03ba7b8888c526ab2f5a13fa65dd1b36e49fdf6277bdf42c4427f  https://openinterest.news/rehearsal-court-2.txt  the court's rehearsal, second sitting (staged)
 3a8e9fce6880bd537845c7d958d6f05c6a5711dc88357cbce180506014beae67  https://openinterest.news/rehearsal-court.txt  the court's rehearsal (staged, judged: rejected)
+c3ae4e1b3a109eaf744ded5049797eb747eccd78582364791812b0b917d8802b  https://openinterest.news/editions/raw/016/edition.txt  edition № 016
 df4742b5fc9c43abd20313a4018be81a517f8f22d080c32f2e28ce11064e7cf7  https://openinterest.news/editions/raw/015/edition.txt  edition № 015
 78f64022a4e457a469d0568a646b818a38f16aa3fa648d6097e425d05bf94fe4  https://openinterest.news/editions/raw/014/edition.txt  edition № 014
 aaa6b504fb3d55146c2c7bff6db93e852f17849b0af7eba120ee71c1e5a6ac15  https://openinterest.news/editions/raw/013/edition.txt  edition № 013
